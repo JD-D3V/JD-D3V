@@ -23,7 +23,7 @@ I build systems software, developer tools, cloud-backed hardware, and ML pipelin
 | :--- | :--- | :--- |
 | **[The Boring Web Browser](https://github.com/JD-D3V/boring-web-browser)** · [Site](https://jd-d3v.github.io/boring-web-browser/) | `C++` `Rust` `Python` `Go` | De-Googled Windows Chromium fork (Release 3 / v157): 99 C++ patches, Rust tracker blocking, 76 test suites, 5 CI workflows, and automated releases. |
 | **[Frostwatch](https://frostwatch.ca)** | `Go` `C++17` `AWS` `Next.js` | Cellular ESP32-S3 farm freeze monitor with a Go/AWS rules engine, escalating SMS and phone call tree, and 1,300+ automated tests. *(private repo)* |
-| **Ferry** | `Go` `Rust` `TypeScript` `WSL2` | Windows Docker Desktop alternative running Docker Engine inside WSL2 without admin rights, with dual Ed25519 + post-quantum ML-DSA-65 signed updates. *(preparing public release)* |
+| **Ferry** | `Go` `Rust` `TypeScript` `WSL2` `MCP` | Windows Docker Desktop alternative running Docker Engine in WSL2 without admin rights, with a built-in MCP server and JSON CLI for AI agents plus Ed25519 + ML-DSA-65 signed updates. *(preparing public release)* |
 | **SplitBench · IEEE IRI 2026** | `PyTorch` `Docker` `Python` | Split Federated Learning benchmark (7 SFL modes, 7 datasets), cross-device training-time scheduler (<2% prediction error), and accepted IEEE IRI 2026 paper. |
 | **[StretchGoals](https://github.com/darrenlyl/stretchGoals)** | `Electron` `MediaPipe` `ElevenLabs` `Vosk` | 1st / 49 teams, MRUHacks 2026. On-device 33-landmark webcam posture coach with an offline wake-word voice agent (Maizy). |
 
