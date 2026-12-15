@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="184" viewBox="0 0 860 184" fill="none" role="img" aria-label="Joseph Mills — Systems and ML Engineer">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="860" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <linearGradient id="accentLight" x1="24" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969DA"/>
+      <stop offset="55%" stop-color="#218BFF"/>
+      <stop offset="100%" stop-color="#218BFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotsLight" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#D0D7DE" fill-opacity="0.75"/>
+    </pattern>
+    <clipPath id="cardClipLight">
+      <rect x="0.5" y="0.5" width="859" height="183" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipLight)">
+    <rect x="0.5" y="0.5" width="859" height="183" rx="12" fill="url(#bgLight)"/>
+    <rect x="460" y="0" width="400" height="184" fill="url(#dotsLight)"/>
+    <rect x="24" y="0.5" width="396" height="2" fill="url(#accentLight)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="183" rx="12" stroke="#D0D7DE" stroke-width="1"/>
+
+  <!-- Left: Editorial Identity -->
+  <circle cx="38" cy="36" r="3.5" fill="#1A7F37"/>
+  <text x="50" y="40" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">CALGARY, AB · SYSTEMS &amp; APPLIED ML</text>
+
+  <text x="34" y="88" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">Joseph Mills</text>
+  <text x="252" y="88" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="500">@JD-D3V</text>
+
+  <text x="34" y="118" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">CS @ Mount Royal University  ·  NSERC USRA  ·  IEEE IRI 2026</text>
+
+  <line x1="34" y1="138" x2="500" y2="138" stroke="#E1E6EB" stroke-width="1"/>
+  <text x="34" y="159" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600">C++</text>
+  <text x="64" y="159" fill="#AFB8C1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">·</text>
+  <text x="79" y="159" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600">Rust</text>
+  <text x="117" y="159" fill="#AFB8C1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">·</text>
+  <text x="132" y="159" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600">Go</text>
+  <text x="155" y="159" fill="#AFB8C1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">·</text>
+  <text x="170" y="159" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">Python</text>
+  <text x="223" y="159" fill="#AFB8C1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">·</text>
+  <text x="238" y="159" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">TypeScript</text>
+  <text x="320" y="159" fill="#AFB8C1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">·</text>
+  <text x="335" y="159" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">AWS / Linux / WSL2</text>
+
+  <!-- Right: Minimal Systems Spec Panel -->
+  <rect x="528" y="24" width="304" height="136" rx="8" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <line x1="528" y1="49" x2="832" y2="49" stroke="#E8ECEF" stroke-width="1"/>
+  <circle cx="544" cy="36.5" r="3" fill="#D0D7DE"/>
+  <circle cx="556" cy="36.5" r="3" fill="#D0D7DE"/>
+  <circle cx="568" cy="36.5" r="3" fill="#D0D7DE"/>
+  <text x="818" y="40" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">profile.toml</text>
+
+  <text x="544" y="72" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">systems</text>
+  <text x="614" y="72" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">Chromium · WSL2 · IoT</text>
+
+  <text x="544" y="96" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">paper</text>
+  <text x="614" y="96" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">IEEE IRI 2026 (SFL)</text>
+
+  <text x="544" y="120" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">award</text>
+  <text x="614" y="120" fill="#1A7F37" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">1st / 49 · MRUHacks</text>
+
+  <text x="544" y="144" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">web</text>
+  <text x="614" y="144" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">josephmills.dev</text>
+</svg>
